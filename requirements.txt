@@ -1,0 +1,8 @@
+# Core (stub runs and real-model runs)
+openai==3.57.0
+anthropic==2.12.0
+# Real MCP transport (--transport mcp)
+mcp==2.3.0
+# Running unmodified AgentDojo suites (testbed/agentdojo_adapter.py)
+agentdojo==0.1.35
+pytest==9.2.0
